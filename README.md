@@ -57,7 +57,7 @@
 - Strengthen my programming fundamentals.
 - Explore Artificial Intelligence and Machine Learning.
 - Improve problem-solving abilities.
-- Build practical projects.
+- Build real-time projects.
 - Become a skilled software and AI developer.
 
 ## 📊 GITHUB STATISTICS
